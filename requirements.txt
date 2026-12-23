@@ -4,6 +4,6 @@ Django==6.1.4
 protobuf==7.34.1
 psycopg2-binary==2.9.10
 python-decouple==3.8
-sqlparse==0.6.0
+sqlparse==0.6.1
 tornado==6.6.1
 typing_extensions==4.12.1
